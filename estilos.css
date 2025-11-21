@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Pacifico&display=swap');
+h1 {
+    font-family: "Pacifico", cursive;
+    color: #d2691e;
+    font-size: 50px;
+    text-align: center;
+}
+h2 {
+    font-size: 30px;
+    color: #00008b;
+    font-family: "Caveat", cursive;
+}
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: #008b8b;
+}
+li {
+    font-family: Arial, Helvetica, sans-serif;
+}
+a:link {text-decoration: none;}
+a:visited {color: grey;}
+a:hover {color: red;
+font-weight: bold;}
+a:active {color: forestgreen;}
+table {width: 33%;
+    text-align: center;
+    margin: auto;
+background-color: antiquewhite;
+}
+table,th,td {border:2px solid brown; border-collapse: collapse;}
+body {background-image: url(images/brico.jpg);
+background-size: cover;}

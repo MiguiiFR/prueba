@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+label { font-family: Arial, Helvetica, sans-serif;font-size: 18px;}
+h1 {color: brown; font-size: 25px; font-family: Arial, Helvetica, sans-serif;}
+body {background-color: antiquewhite;}
+
+
+    </style>
+</head>
+<body>
+    <form action="formulario.php" method="get">
+    <h1>Formulario de información</h1>
+<fieldset>
+    <legend>Sus Datos</legend>
+    <p>
+<label for="nombre-apellidos">Nombre y Apellidos: </label>
+<input type="text" id="nombre-apellidos" maxlength="50" name="nombre-apellidos">
+    </p>
+    <p>
+<label for="contraseña">Contraseña: </label>
+<input type="password" id="contraseña" maxlength="8" name="contraseña">
+    </p>
+    <p>
+    <label for="usuario">Usuario: </label>
+    <input type="text" id="usuario" name="usuario">
+</p>
+<p>Nivel: </p>
+<p>
+    <input type="radio" name="Profesional" id="Profesional">
+    <label for="profesional">Profesional</label>
+</p>
+<p>
+ <input type="radio" checked name="Avanzado" id="Avanzado">
+    <label for="Avanzado">Avanzado</label>
+</p>
+<p>
+     <input type="radio" name="Principiante" id="Principiante">
+    <label for="Principiante">Principiante</label>
+</p>
+
+</fieldset>
+<p>
+    <label for="nacionalidad">Nacionalidad:</label>
+    <select name="nacionalidad" id="nacionalidad">
+<option value="Esp" selected>España</option>
+<option value="And">Andorra</option>
+<option value="FR">Francia</option>
+
+    </select>
+</p>
+<p>
+<label for="descripción">Descripción:</label>
+<textarea name="descripción" id="descripción" rows="5" cols="30"></textarea>
+</p>
+<p>
+    <input type="checkbox" checked id="deseo" name="deseo">Deseo recibir información sobre novedades y ofertas
+</p>
+<p>
+    <input type="checkbox" name="infor" id="infor">Declaro haber leído y aceptado las condiciones del programa y de la normativa sobre protección de datos
+</p>
+<p>
+    Adjuntar foto: <input type="file" name="foto">
+</p>
+<input type="submit" value="Enviar">
+<input type="reset" value="Borra datos">
+</form>
+
+</body>
+</html>
